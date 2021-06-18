@@ -1,0 +1,3 @@
+# wyga PHP
+
+[ONBUILD](onbuild)
