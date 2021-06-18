@@ -5,7 +5,10 @@
 ```
 docker system prune -f -a
 time docker build -t php-upstream -f Dockerfile.upstream .
+```
 
+
+```
 real    7m16.148s
 user    0m0.615s
 sys     0m0.252s
@@ -14,7 +17,9 @@ sys     0m0.252s
 ```
 docker system prune -f -a
 time docker build -t php-wyga -f Dockerfile.wyga .
+```
 
+```
 real    1m53.862s
 user    0m0.109s
 sys     0m0.052s
