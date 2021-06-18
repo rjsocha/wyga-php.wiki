@@ -1,7 +1,7 @@
 # wyga PHP
 
 ## English
-[ONBUILD Mode](onbuild)
+* [Comparison Upstream build vs wyga](speed-comparsion)
 
 
 
