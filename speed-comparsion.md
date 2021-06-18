@@ -26,6 +26,13 @@ sys     0m0.052s
 ```
 ## Comparison
 
+| version            | time (s) | diffrence      | size   | diffrence       | 
+|--------------------|----------|----------------|--------|-----------------|
+| php:8.0-fpm-buster |    436   |    3,8 / 100 % | 483 MB |     2 / 100%    |
+| wyga/php:8.0       |    114   |    1   / 26%   | 240 MB |     1 / 50%     |
+
+
+
 ## Dockerfiles
 Dockerfile.upstream
 ```
