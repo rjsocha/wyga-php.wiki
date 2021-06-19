@@ -1,4 +1,4 @@
-# Comparison Upstream build vs wyga
+# Comparison upstream build vs wyga
 ## Comparison
 
 | version            | time (s) | diffrence      | size   | diffrence       | 
