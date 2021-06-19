@@ -17,8 +17,21 @@ Time in seconds
 | php:8.0-fpm-buster |    414   |   435      | 395              |  344       |  233       | 491 MB     |
 | wyga/php:8.0       |    211   |   115      | 43               |  96        |  80        | 245 MB     |
 
+## Upstream
 
-With cached (pre pulled) base images:
+```
+docker system prune -f -a
+time docker build -t upstream:8 -f df.upstream "https://github.com/rjsocha/wyga-php.git#master:examples"
+```
+
+## Wyga
+```
+docker system prune -f -a
+time docker build -t wyga:8 -f df.wyga "https://github.com/rjsocha/wyga-php.git#master:examples"
+```
+
+
+### With cached (pre pulled) base images:
 
 Time in seconds
 | version            | Laptop   | Bare metal | Play With Docker | Digital 2  | Digital 2  | 
@@ -27,7 +40,7 @@ Time in seconds
 
 
 ```
-docker system prune -f
+docker system prune -f -a
 ```
 
 ```
@@ -67,20 +80,6 @@ Digital Ocean's droplet 1G RAM, 25 GB NVMe SSD, 1 vcpu ($6 instnace)
 |--------------------|----------|-------------|--------|-----------|
 | php:8.0-fpm-buster |   426    | 4,2 / 100 % | 491 MB | 2 / 100%  |
 | wyga/php:8.0       |   101    | 1 / 23 %    | 245 MB | 1 / ~50%  |
-
-
-## Upstream
-
-```
-docker system prune -f -a
-time docker build -t upstream:8 -f df.upstream "https://github.com/rjsocha/wyga-php.git#master:examples"
-```
-
-## Wyga
-```
-docker system prune -f -a
-time docker build -t wyga:8 -f df.wyga "https://github.com/rjsocha/wyga-php.git#master:examples"
-```
 
 ## Dockerfiles
 Dockerfile.upstream
