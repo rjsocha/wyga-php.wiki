@@ -1,5 +1,9 @@
 # Comparison upstream build vs wyga
 ## Comparison
+
+| System    | Specs|
+|-----------|----------|
+
 Laptop on home office link (~15Mbit/s)
 
 | version            | time (s) | diffrence      | size   | diffrence       | 
