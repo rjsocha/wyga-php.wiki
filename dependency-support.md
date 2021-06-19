@@ -37,5 +37,3 @@ Extension memcached-igbinary conflicts with memcached
 Unable to contiune... aborting
 ```
 
-```
-
