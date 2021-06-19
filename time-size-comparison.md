@@ -34,7 +34,7 @@ Digital Ocean's droplet 1G RAM, 25 GB NVMe SSD, 1 vcpu ($6 instnace)
 
 ```
 docker system prune -f -a
-time docker build -t wyga:8 -f df.upstream "https://github.com/rjsocha/wyga-php.git#master:examples"
+time docker build -t upstream:8 -f df.upstream "https://github.com/rjsocha/wyga-php.git#master:examples"
 ```
 
 ## Wyga
