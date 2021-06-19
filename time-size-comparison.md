@@ -4,8 +4,8 @@
 Time in seconds
 | version            | Laptop   | Bare metal | Play With Docker | Digital 2  | Digital 2  | Image size |
 |--------------------|----------|------------|------------------|------------|------------|------------|
-| php:8.0-fpm-buster |    414   |    ~2 / 100 %  | 491 MB |     2 / 100%    |
-| wyga/php:8.0       |    211   |    1  / ~50%   | 240 MB |     1 / ~50%    |
+| php:8.0-fpm-buster |    414   |   441      | 395              |  426       |  233       | 491 MB     |
+| wyga/php:8.0       |    211   |    114     | 43               |  101       |  83        |            |
 
 | System    | Specs|
 |-----------|----------|
