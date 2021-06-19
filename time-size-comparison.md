@@ -2,12 +2,6 @@
 ## Comparison
 ![chart](https://github.com/rjsocha/wyga-php/raw/master/asset/wyga-vs-upstream.png)
 
-Time in seconds
-| version            | Laptop   | Bare metal | Play With Docker | Digital 2  | Digital 2  | Image size |
-|--------------------|----------|------------|------------------|------------|------------|------------|
-| php:8.0-fpm-buster |    414   |   441      | 395              |  426       |  233       | 491 MB     |
-| wyga/php:8.0       |    211   |    114     | 43               |  101       |  83        | 245 MB     |
-
 | System    | Specs|
 |-----------|----------|
 | Laptop    |          |
@@ -15,6 +9,14 @@ Time in seconds
 | Play With Docker | https://labs.play-with-docker.com/  |
 | Digital 1 | Digital Ocean's droplet, 1G RAM, 25 GB NVMe SSD, 1 shared cpu ($6 instnace) |
 | Digital 2 | Digital Ocean's droplet, 8G RAM, 50 GB SSD, 4 dedicated cpus ($80 instnace) |
+
+
+Time in seconds
+| version            | Laptop   | Bare metal | Play With Docker | Digital 2  | Digital 2  | Image size |
+|--------------------|----------|------------|------------------|------------|------------|------------|
+| php:8.0-fpm-buster |    414   |   441      | 395              |  426       |  233       | 491 MB     |
+| wyga/php:8.0       |    211   |    114     | 43               |  101       |  83        | 245 MB     |
+
 
 With cached (pre pulled) base images:
 
