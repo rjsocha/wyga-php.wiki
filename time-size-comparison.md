@@ -18,7 +18,15 @@ Time in seconds
 With cached (pre pulled) base images:
 
 ```
+docker system prune -f -a
+```
+
+```
 curl -s https://raw.githubusercontent.com/rjsocha/wyga-php/master/examples/wyga-pull-all | bash -s -- 8.0
+```
+
+```
+time docker build -t wyga:8 -f df.wyga "https://github.com/rjsocha/wyga-php.git#master:examples"
 ```
 
 
