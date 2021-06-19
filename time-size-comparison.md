@@ -1,8 +1,26 @@
 # Comparison upstream build vs wyga
 ## Comparison
 
+Time in seconds
+| version            | Laptop   | Bare metal | Play With Docker | Digital 2  | Digital 2  | Image size |
+|--------------------|----------|------------|------------------|------------|------------|------------|
+| php:8.0-fpm-buster |    414   |    ~2 / 100 %  | 491 MB |     2 / 100%    |
+| wyga/php:8.0       |    211   |    1  / ~50%   | 240 MB |     1 / ~50%    |
+
 | System    | Specs|
 |-----------|----------|
+| Laptop    |          |
+| Bare metal |         |
+| Play With Docker | https://labs.play-with-docker.com/  |
+| Digital 1 | Digital Ocean's droplet, 1G RAM, 25 GB NVMe SSD, 1 shared cpu ($6 instnace) |
+| Digital 2 | Digital Ocean's droplet, 8G RAM, 50 GB SSD, 4 dedicated cpus ($80 instnace) |
+
+With cached (pre pulled) base images:
+
+```
+curl -s https://raw.githubusercontent.com/rjsocha/wyga-php/master/examples/wyga-pull-all | bash
+```
+
 
 Laptop on home office link (~15Mbit/s)
 
