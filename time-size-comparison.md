@@ -1,16 +1,26 @@
 # Comparison upstream build vs wyga
 ## Comparison
+Laptop on home office link (~15Mbit/s)
 
 | version            | time (s) | diffrence      | size   | diffrence       | 
 |--------------------|----------|----------------|--------|-----------------|
-| php:8.0-fpm-buster |    436   |    3,8 / 100 % | 483 MB |     2 / 100%    |
-| wyga/php:8.0       |    114   |    1   / 26%   | 240 MB |     1 / 50%     |
+| php:8.0-fpm-buster |    -     |     / 100 %    | 491 MB |     2 / 100%    |
+| wyga/php:8.0       |    211   |    1   / 26%   | 240 MB |     1 / ~50%    |
+
+
+Bare metal server (~100Mbit/s)
+
+| version            | time (s) | diffrence      | size   | diffrence       | 
+|--------------------|----------|----------------|--------|-----------------|
+| php:8.0-fpm-buster |    441   |    3,8 / 100 % | 491 MB |     2 / 100%    |
+| wyga/php:8.0       |    114   |    1   / 25%   | 245 MB |     1 / ~50%    |
 
 Tests on https://labs.play-with-docker.com/
-| version            | time (s) | diffrence      | size   | diffrence       | 
-|--------------------|----------|----------------|--------|-----------------|
-| php:8.0-fpm-buster |    436   |    3,8 / 100 % | 483 MB |     2 / 100%    |
-| wyga/php:8.0       |    114   |    1   / 26%   | 240 MB |     1 / 50%     |
+
+| version            | time (s) | diffrence   | size   | diffrence | 
+|--------------------|----------|-------------|--------|-----------|
+| php:8.0-fpm-buster |    413   | 9,6 / 100 % | 491 MB | 2 / 100%  |
+| wyga/php:8.0       |    43    | 1 / 11%     | 245 MB | 1 / ~50%  |
 
 
 ## Upstream
