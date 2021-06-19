@@ -26,8 +26,8 @@ Digital Ocean's droplet 1G RAM, 25 GB NVMe SSD, 1 vcpu ($6 instnace)
 
 | version            | time (s) | diffrence   | size   | diffrence | 
 |--------------------|----------|-------------|--------|-----------|
-| php:8.0-fpm-buster |          |  / 100 % | 491 MB | 2 / 100%  |
-| wyga/php:8.0       |   101    | 1 / %     | 245 MB | 1 / ~50%  |
+| php:8.0-fpm-buster |   426    | 4,2 / 100 % | 491 MB | 2 / 100%  |
+| wyga/php:8.0       |   101    | 1 / 23 %    | 245 MB | 1 / ~50%  |
 
 
 ## Upstream
