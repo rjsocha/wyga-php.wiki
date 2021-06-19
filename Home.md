@@ -1,7 +1,9 @@
 # wyga PHP
 
 ## English
-* [Comparison Upstream build vs wyga](speed-comparsion)
+* [Comparison Upstream build vs wyga](time-size-comparison)
+* [Merge mode](time-size-comparison)
+
 
 
 
