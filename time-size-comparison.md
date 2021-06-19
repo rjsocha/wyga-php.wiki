@@ -17,6 +17,12 @@ Time in seconds
 
 With cached (pre pulled) base images:
 
+Time in seconds
+| version            | Laptop   | Bare metal | Play With Docker | Digital 2  | Digital 2  | 
+|--------------------|----------|------------|------------------|------------|------------|
+| wyga/php:8.0       |    43    |       30   |        24        |      -     |     -      |
+
+
 ```
 docker system prune -f -a
 ```
