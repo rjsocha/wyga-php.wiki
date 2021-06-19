@@ -6,31 +6,24 @@
 | php:8.0-fpm-buster |    436   |    3,8 / 100 % | 483 MB |     2 / 100%    |
 | wyga/php:8.0       |    114   |    1   / 26%   | 240 MB |     1 / 50%     |
 
+Tests on https://labs.play-with-docker.com/
+| version            | time (s) | diffrence      | size   | diffrence       | 
+|--------------------|----------|----------------|--------|-----------------|
+| php:8.0-fpm-buster |    436   |    3,8 / 100 % | 483 MB |     2 / 100%    |
+| wyga/php:8.0       |    114   |    1   / 26%   | 240 MB |     1 / 50%     |
 
 
 ## Upstream
 
 ```
 docker system prune -f -a
-time docker build -t php-upstream -f Dockerfile.upstream .
-```
-
-```
-real    7m16.148s
-user    0m0.615s
-sys     0m0.252s
+time docker build -t wyga:8 -f df.upstream "https://github.com/rjsocha/wyga-php.git#master:examples"
 ```
 
 ## Wyga
 ```
 docker system prune -f -a
-time docker build -t php-wyga -f Dockerfile.wyga .
-```
-
-```
-real    1m53.862s
-user    0m0.109s
-sys     0m0.052s
+time docker build -t wyga:8 -f df.wyga "https://github.com/rjsocha/wyga-php.git#master:examples"
 ```
 
 ## Dockerfiles
@@ -99,7 +92,7 @@ FROM wyga/php-ext-sysvshm:8.0
 FROM wyga/php-ext-xdebug:8.0
 FROM wyga/php-ext-sockets:8.0
 
-FROM wyga/merge:30 as merge
+FROM wyga/merge:27 as merge
 FROM wyga/php-merge:8.0
 ```
 
