@@ -18,7 +18,7 @@ Time in seconds
 With cached (pre pulled) base images:
 
 ```
-curl -s https://raw.githubusercontent.com/rjsocha/wyga-php/master/examples/wyga-pull-all | bash
+curl -s https://raw.githubusercontent.com/rjsocha/wyga-php/master/examples/wyga-pull-all | bash -s -- 8.0
 ```
 
 
