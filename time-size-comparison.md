@@ -4,8 +4,8 @@ Laptop on home office link (~15Mbit/s)
 
 | version            | time (s) | diffrence      | size   | diffrence       | 
 |--------------------|----------|----------------|--------|-----------------|
-| php:8.0-fpm-buster |    -     |     / 100 %    | 491 MB |     2 / 100%    |
-| wyga/php:8.0       |    211   |    1   / 26%   | 240 MB |     1 / ~50%    |
+| php:8.0-fpm-buster |    414   |    ~2 / 100 %  | 491 MB |     2 / 100%    |
+| wyga/php:8.0       |    211   |    1  / ~50%   | 240 MB |     1 / ~50%    |
 
 
 Bare metal server (~100Mbit/s)
@@ -21,6 +21,13 @@ Tests on https://labs.play-with-docker.com/
 |--------------------|----------|-------------|--------|-----------|
 | php:8.0-fpm-buster |    413   | 9,6 / 100 % | 491 MB | 2 / 100%  |
 | wyga/php:8.0       |    43    | 1 / 11%     | 245 MB | 1 / ~50%  |
+
+Digital Ocean's droplet 1G RAM, 25 GB NVMe SSD, 1 vcpu ($6 instnace)
+
+| version            | time (s) | diffrence   | size   | diffrence | 
+|--------------------|----------|-------------|--------|-----------|
+| php:8.0-fpm-buster |          |  / 100 % | 491 MB | 2 / 100%  |
+| wyga/php:8.0       |   101    | 1 / %     | 245 MB | 1 / ~50%  |
 
 
 ## Upstream
